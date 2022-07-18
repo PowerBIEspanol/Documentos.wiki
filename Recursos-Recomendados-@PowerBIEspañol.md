@@ -194,7 +194,7 @@ https://www.youtube.com/watch?v=LGxobHdJ5Rs
 
 ### Aplicando seguridad en Power BI
 
-https://www.youtube.com/watch?v=Apawbtj3WuQ
+https://youtu.be/Apawbtj3WuQ?t=2246
 
 
 
