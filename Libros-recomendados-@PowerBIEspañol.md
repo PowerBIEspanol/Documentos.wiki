@@ -1,0 +1,22 @@
+# Libros en Español recomendados por el canal @PowerBIEspañol
+
+## Curso de Power BI (por Ana María Bisbé, Editorial Anaya)
+https://anayamultimedia.es/libro/manuales-imprescindibles/curso-de-power-bi-ana-maria-bisbe-york-9788441544345/
+
+## Fundamentos de Modelado en Estrella ( por Antonio Jurado, editorial MLBI.IO)
+https://www.lulu.com/shop/antonio-jurado/fundamentos-de-modelado-en-estrella/paperback/product-4wy8v5.html
+
+## Power BI Dataflows ( por Francisco Mullor, editorial MLBI.IO)
+https://www.lulu.com/shop/francisco-mullor-cabrera/power-bi-dataflows/paperback/product-y6v2mz.html
+
+## El ADN de PowerQuery ( por Miguel Caballero y Fabián Torres, editorial excelfreebymcs)
+https://eladndepowerpivot.com/adn-powerquery/
+
+## DAX para todos, vol I ( por Didier Atehortúa y Christian Tamayo, editorial MLBI.IO)
+https://www.lulu.com/shop/christian-tamayo-and-didier-atehort%C3%BAa/dax-para-todos-vol-1/paperback/product-pz6qk5.html?page=1&pageSize=4
+
+## Machine Learning en POwer BI con R y Python ( por Pablo Moreno y Gabriel Gomez, editorial MLBI.IO)
+https://www.lulu.com/shop/gabriel-o-gomez-and-pablo-j-moreno/machine-learning-en-powerbi-con-r-y-python/paperback/product-q7npqk.html
+
+## Estados financieros en Excel y Power BI ( por Didier Atehortúa y Julio Rendón)
+https://www.lulu.com/shop/anderson-mora-and-julio-rend%C3%B3n-and-didier-atehort%C3%BAa/estados-financieros-en-excel-y-power-bi/paperback/product-neyk8w.html
