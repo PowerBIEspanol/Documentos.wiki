@@ -1,4 +1,4 @@
-# Libros en Español recomendados por el canal @PowerBIEspañol
+# Libros en Español recomendados @PowerBIEspañol
 
 ## Curso de Power BI (por Ana María Bisbé, Editorial Anaya)
 https://anayamultimedia.es/libro/manuales-imprescindibles/curso-de-power-bi-ana-maria-bisbe-york-9788441544345/
