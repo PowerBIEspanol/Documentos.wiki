@@ -20,3 +20,22 @@ https://www.lulu.com/shop/gabriel-o-gomez-and-pablo-j-moreno/machine-learning-en
 
 ## Estados financieros en Excel y Power BI ( por Didier Atehortúa y Julio Rendón)
 https://www.lulu.com/shop/anderson-mora-and-julio-rend%C3%B3n-and-didier-atehort%C3%BAa/estados-financieros-en-excel-y-power-bi/paperback/product-neyk8w.html
+
+
+# Algunos Libros recomendados en ingles @PowerBIEspañol
+
+## The definitive guide to DAX, 2nd Edition.
+https://www.sqlbi.com/books/the-definitive-guide-to-dax-2nd-edition/
+
+## Master your data
+https://skillwave.training/shop/master-your-data/
+
+## Mastering Power BI
+https://www.packtpub.com/product/mastering-microsoft-power-bi/9781788297233
+
+## Applied Microsoft Power BI
+https://prologika.com/applied-microsoft-power-bi/
+
+## Pro Dax with Power BI
+https://link.springer.com/book/10.1007/978-1-4842-4897-3
+
