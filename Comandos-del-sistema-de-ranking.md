@@ -10,4 +10,4 @@
 
 5) /toprep N : Con el comando /toprep puedes ver el Top N del Ranking.
 
-6) /toprep (W=Week, M=Month, D=Day) : Con el comando /toprep puedes ver el Top del Ranking de la semana en curso .
+6) /toprep (w=semana, m=mes, d=dia) : Con el comando /toprep puedes ver el Top del Ranking de la semana en curso .
