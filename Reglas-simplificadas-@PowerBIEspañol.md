@@ -1,6 +1,6 @@
-### 1) Este es un grupo de Power BI y su ecosistema, por favor no hagas consultas ni comentarios respecto a otras herramientas. 
+### 1) Este es un grupo de Power BI y su ecosistema, por favor no hagas consultas ni comentarios respecto a otras herramientas.
 
-### 2) Está terminante prohibido compartir o solicitar material con derecho de autor
+### 2) Está terminante prohibido compartir o solicitar material con derecho de autor, cualquier usuario del canal que lo haga será expulsado del canal, la piratería es un delito.
 
 
 ### 3) No se permite ningún tipo de falta de respeto, discriminación, acoso o Insultos entre los miembros del grupo.
