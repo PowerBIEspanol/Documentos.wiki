@@ -5,6 +5,11 @@
 ## Power BI:
 
 
+### Sí vengo de Excel, ¿como me puede ayudar Power BI?, ¿cual es la diferencia?, ¿cual es mejor?, en este video Salvador Ramos te lo explica:
+
+https://www.youtube.com/watch?v=8KU3omIC_fg
+
+
 
 ### Conviértase en un analista de datos con Power BI, Microsoft Learn:
 
