@@ -6,7 +6,7 @@
 ### 3) No se permite ningún tipo de falta de respeto, discriminación, acoso o Insultos entre los miembros del grupo.
 
 
-### 4) Se puede difundir información de eventos / encuentros / foros siempre que sean gratuitos y relacionados principalmente con Power BI y su ecosistema.
+### 4) Se puede difundir información de eventos / encuentros / foros, previa autorización de algún administrador del grupo,siempre que sean gratuitos y relacionados principalmente con Power BI y su ecosistema.
 
 
 ### 5) Queda prohibido cualquier tipo de publicidad o spam, salvo las excepciones indicadas por el equipo de admins de acuerdo a las reglas al respecto.
