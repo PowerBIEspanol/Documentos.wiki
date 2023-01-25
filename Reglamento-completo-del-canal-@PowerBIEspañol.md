@@ -25,7 +25,7 @@
 - Está permitido mencionar / opinar en referencia a cualquier material con derecho de autor, siempre y cuando no se comparta el material como tal, sino el enlace al respectivo link de compra / autor, y siempre y cuando las opiniones sean positivas, no se permiten criticas ni opiniones negativas ya qu eno podemos verificarlas.
 
 
-- puedes difundir información de eventos formativos / encuentros / foros / etc, siempre que sean gratuitos y de power bi o su ecosistema, no promociones eventos pagos o de otras tecnologías.
+- puedes difundir información de eventos formativos / encuentros / foros / etc, previa autorización de algún administrador del grupo, siempre que sean gratuitos y de power bi o su ecosistema, no promociones eventos pagos o de otras tecnologías.
 
 
 - Queda prohibida la publicidad o spam de cualquier tipo. salvo las excepciones indicadas por el equipo de admins de acuerdo a las reglas al respecto. Si estás interesado en publicitar cualquier recurso formativo de Power BI de caarcter no gratuito ponte en contacto con los administradores para que te incluyan en el listado de recursos del grupo.
