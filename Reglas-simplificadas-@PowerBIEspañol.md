@@ -18,3 +18,5 @@
 ### 7) Está prohibido contactar por privado a cualquiera de los miembros del grupo,sin su consentimiento o solicitud expresa, especialmente sí hay algún tipo de interés comercial de por medio.
 
 ### 8) Cualquier mensaje qué publiques en el feed es de carácter público y accesible por cualquier miembro del grupo, con lo cual, aunque borres un mensaje qué hayas publicado, es posible qué ese mensaje esté respaldado en muchos sitios y pueda ser publicado en cualquier otro canal ajeno a este grupo o republicado en el canal.
+
+### 9) No está permitido dar respuestas generadas por Inteligencias Artificiales como ChatGPT u otras similares, ya que cada persona puede buscarlas por si misma en la propia herramienta.
