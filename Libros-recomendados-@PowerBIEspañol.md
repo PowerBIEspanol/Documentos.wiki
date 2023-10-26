@@ -27,8 +27,11 @@ https://www.lulu.com/shop/anderson-mora-and-julio-rend%C3%B3n-and-didier-atehort
 ## The definitive guide to DAX, 2nd Edition.
 https://www.sqlbi.com/books/the-definitive-guide-to-dax-2nd-edition/
 
-## Master your data
+## Master your data ( la bíblia de M)
 https://skillwave.training/shop/master-your-data/
+
+## Collect, Combine, and Transform Data Using Power Query in Excel and Power BI (Business Skills)
+https://www.amazon.com/-/es/Gil-Raviv/dp/1509307958/
 
 ## Mastering Power BI
 https://www.packtpub.com/product/mastering-microsoft-power-bi/9781788297233
