@@ -1,5 +1,11 @@
 # Libros en Español recomendados @PowerBIEspañol
 
+## Tratamiento de datos con Power Query
+https://www.amazon.es/Tratamiento-datos-Power-MANUALES-IMPRESCINDIBLES/dp/8441547483
+
+## Control de gestión con Excel y Power Query: Soluciones a problemas reales económicos-financieros
+https://www.amazon.es/Control-gesti%C3%B3n-Excel-Power-econ%C3%B3micos-financieros/dp/8441547750
+
 ## Curso de Power BI (por Ana María Bisbé, Editorial Anaya)
 https://anayamultimedia.es/libro/manuales-imprescindibles/curso-de-power-bi-ana-maria-bisbe-york-9788441544345/
 
