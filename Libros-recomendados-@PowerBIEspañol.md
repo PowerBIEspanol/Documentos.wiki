@@ -39,8 +39,8 @@ https://skillwave.training/shop/master-your-data/
 ## Collect, Combine, and Transform Data Using Power Query in Excel and Power BI (Business Skills)
 https://www.amazon.com/-/es/Gil-Raviv/dp/1509307958/
 
-## Mastering Power BI
-https://www.packtpub.com/product/mastering-microsoft-power-bi/9781788297233
+## Mastering Power BI (2nd edition)
+https://www.packtpub.com/product/mastering-microsoft-power-bi-second-edition/9781801811484
 
 ## Applied Microsoft Power BI
 https://prologika.com/applied-microsoft-power-bi/
