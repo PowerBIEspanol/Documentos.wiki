@@ -21,8 +21,14 @@ https://www.lulu.com/shop/francisco-mullor-cabrera/power-bi-dataflows/paperback/
 ## El ADN de PowerQuery ( por Miguel Caballero y Fabián Torres, editorial excelfreebymcs)
 https://eladndepowerpivot.com/adn-powerquery/
 
+## Power Query paso a paso
+https://powerskills.tech/libros/power-query-paso-a-paso/
+
 ## DAX para todos, vol I ( por Didier Atehortúa y Christian Tamayo, editorial MLBI.IO)
 https://www.lulu.com/shop/christian-tamayo-and-didier-atehort%C3%BAa/dax-para-todos-vol-1/paperback/product-pz6qk5.html?page=1&pageSize=4
+
+## Plantillas DAX para Power BI y Power Pivot ( por José Manuel Pomares, editorial Anaya 
+https://anayamultimedia.es/libro/manuales-imprescindibles/plantillas-dax-para-power-bi-y-power-pivot-jose-manuel-pomares-medrano-9788441550339/
 
 ## Machine Learning en Power BI con R y Python ( por Pablo Moreno y Gabriel Gomez, editorial MLBI.IO)
 https://www.lulu.com/shop/gabriel-o-gomez-and-pablo-j-moreno/machine-learning-en-powerbi-con-r-y-python/paperback/product-q7npqk.html
