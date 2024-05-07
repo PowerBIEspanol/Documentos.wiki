@@ -9,6 +9,9 @@ https://www.amazon.es/Control-gesti%C3%B3n-Excel-Power-econ%C3%B3micos-financier
 ## Curso de Power BI (por Ana María Bisbé, Editorial Anaya)
 https://anayamultimedia.es/libro/manuales-imprescindibles/curso-de-power-bi-ana-maria-bisbe-york-9788441544345/
 
+## Impacta con Power BI (por Salvador Ramos, editorial MLBI.IO)
+https://elfuturodelosdatos.com/libro
+
 ## Fundamentos de Modelado en Estrella ( por Antonio Jurado, editorial MLBI.IO)
 https://www.lulu.com/shop/antonio-jurado/fundamentos-de-modelado-en-estrella/paperback/product-4wy8v5.html
 
