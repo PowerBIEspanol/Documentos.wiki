@@ -55,6 +55,9 @@ https://www.lulu.com/shop/gabriel-o-gomez-and-pablo-j-moreno/machine-learning-en
 
 ## Power BI en general, multitópicos
 
+### Microsoft Power BI Cookbook.
+https://www.packtpub.com/en-es/product/microsoft-power-bi-cookbook-9781801813044
+
 ### Mastering Power BI (2nd edition)
 https://www.packtpub.com/product/mastering-microsoft-power-bi-second-edition/9781801811484
 
@@ -70,6 +73,12 @@ https://www.amazon.es/Pro-Power-Architecture-Development-Deployment/dp/148429537
 The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition.
 https://www.amazon.es/Data-Warehouse-Toolkit-Definitive-Dimensional
 
+Star Schema The Complete Reference
+https://www.amazon.es/Schema-Complete-Reference-Christopher-Adamson/dp/0071744320
+
+Expert Data Modeling with Power BI: Enrich and optimize your data models to get the best out of Power BI for reporting and business needs, Second Edition
+https://www.packtpub.com/en-es/product/expert-data-modeling-with-power-bi-9781803246246
+
 
 ## DAX
 
@@ -79,6 +88,8 @@ https://www.sqlbi.com/books/the-definitive-guide-to-dax-2nd-edition/
 ### Pro Dax with Power BI
 https://link.springer.com/book/10.1007/978-1-4842-4897-3
 
+### Supercharge Power BI: Power BI is Better When you Learn to Write DAX
+https://exceleratorbi.com.au/supercharge-power-bi-3rd-edition/
 
 ## Power Query / M / Dataflows
 
@@ -94,5 +105,11 @@ https://www.amazon.es/Collect-Combine-Transform-Business-Skills/dp/1509307958
 
 ## Machine Learning / Data Science / IA con Power BI
 
-Extending Power BI with Python and R: Perform advanced analysis using the power of analytical languages
+### Extending Power BI with Python and R: Perform advanced analysis using the power of analytical languages
 https://www.packtpub.com/en-es/product/extending-power-bi-with-python-and-r-9781837639533
+
+### Artificial Intelligence with Power BI: Take your data analytics skills to the next level by leveraging the AI capabilities in Power BI
+https://www.packtpub.com/en-es/product/artificial-intelligence-with-power-bi-9781801814638
+
+### Self-Service AI with Power BI Desktop
+https://link.springer.com/book/10.1007/978-1-4842-6231-3
