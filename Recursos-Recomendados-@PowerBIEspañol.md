@@ -206,3 +206,8 @@ https://youtu.be/Apawbtj3WuQ?t=2246
 ### Protegiendo nuestros informes de los malos
 
 https://www.youtube.com/watch?v=nDuW37G14OQ
+
+
+## Tecnologías relacionadas
+### Curso de T-SQL de 0 a 100, por Roberto Carrancio (SoyDBA.com)
+https://youtube.com/playlist?list=PL3tnZZFIP9dYKWmlg9rRMhIPIhh_9PEXK&si=OZsq4ytqrQ4xYmfN
