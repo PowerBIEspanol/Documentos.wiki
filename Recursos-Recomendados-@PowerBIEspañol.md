@@ -208,6 +208,20 @@ https://youtu.be/Apawbtj3WuQ?t=2246
 https://www.youtube.com/watch?v=nDuW37G14OQ
 
 
+
+
+### Power BI Quizz con Francisco Gutierrez, administración y gobierno de Power BI:
+
+https://www.youtube.com/live/SuF5d7HBAaQ?si=KH0R0cdP-Wb_Jnk8
+
+
+
+### Power BI Quizz con Toni Jurado, gateways en Power BI:
+
+https://www.youtube.com/live/LEFRCGJEr3I?si=EAzB2kW8sT4P98vC
+
+
+
 ## Tecnologías relacionadas
 ### Curso de T-SQL de 0 a 100, por Roberto Carrancio (SoyDBA.com)
 https://youtube.com/playlist?list=PL3tnZZFIP9dYKWmlg9rRMhIPIhh_9PEXK&si=OZsq4ytqrQ4xYmfN
