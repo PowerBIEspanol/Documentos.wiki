@@ -38,6 +38,9 @@ https://powerskills.tech/libros/power-query-paso-a-paso/
 
 ## DAX
 
+### Curso de lenguaje DAX ( por Ana María Bisbé, editorial Anaya)
+https://anayamultimedia.es/libro/manuales-imprescindibles/curso-de-lenguaje-dax-ana-maria-bisbe-york-9788441550841/
+
 ### DAX para todos, vol I ( por Didier Atehortúa y Christian Tamayo, editorial MLBI.IO)
 https://www.lulu.com/shop/christian-tamayo-and-didier-atehort%C3%BAa/dax-para-todos-vol-1/paperback/product-pz6qk5.html?page=1&pageSize=4
 
